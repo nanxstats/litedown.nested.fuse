@@ -1,0 +1,18 @@
+Package: litedown.nested.fuse
+Title: Minimal Reproducible Example for Nested litedown::fuse()
+Version: 0.0.0.9000
+Authors@R: person(
+    "Nan", "Xiao",
+    email = "me@nanx.me",
+    role = c("aut", "cre")
+  )
+Description: Minimal package that reproduces a nested 'litedown::fuse()'
+    bug where an inner render inherits the outer figure directory and
+    deletes the outer vignette's first plot file.
+License: CC0-1.0
+Encoding: UTF-8
+Suggests:
+    litedown
+VignetteBuilder:
+    litedown
+RoxygenNote: 7.3.3

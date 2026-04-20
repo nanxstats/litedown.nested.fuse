@@ -1,0 +1,36 @@
+---
+title: "Nested fuse MRE"
+output: html
+vignette: >
+  %\VignetteEngine{litedown::vignette}
+  %\VignetteIndexEntry{Nested fuse MRE}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include=FALSE}
+litedown::reactor(collapse = TRUE, comment = "#>")
+```
+
+```{r}
+library(litedown.nested.fuse)
+```
+
+Outer figure 1 is created in `chunk-3`.
+
+```{r}
+plot(1:5, 1:5, main = "Outer figure 1")
+```
+
+This calls `render_report()`, which uses `litedown::fuse()` again.
+
+```{r}
+report_path <- tempfile(fileext = ".html")
+render_report(report_path)
+report_path
+```
+
+Outer figure 2 is created after the nested render.
+
+```{r}
+plot(1:5, 5:1, main = "Outer figure 2")
+```

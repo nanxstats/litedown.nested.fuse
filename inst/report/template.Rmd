@@ -1,0 +1,17 @@
+---
+title: "Nested Fuse Report"
+output: html
+---
+
+```{r, include=FALSE}
+litedown::reactor(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+```{r}
+report_message <- "nested report ran"
+report_message
+```
+
+```{r}
+summary(1:5)
+```
